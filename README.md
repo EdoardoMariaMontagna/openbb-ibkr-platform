@@ -33,6 +33,7 @@ The same codebase runs on both OpenBB release lines:
 | REST API (`serve_api.sh`) | ✅ | ✅ |
 | MCP server (`serve_mcp.sh`) | ⛔ refused by default ([why](SECURITY.md#known-upstream-issues)) | ✅ with server auth |
 | Default quote provider | `yfinance` | `yfinance` if installed (`.[yfinance5]`), else `nasdaq` |
+| Upstream OpenBB license | AGPL-3.0-only | Apache-2.0 (since the V5 release, 2026-09-29) |
 
 OpenBB 5 regrouped its commands by provider (`obb.equity.price.quote(provider="x")`
 became `obb.x.equity...`). All calls from this project go through
